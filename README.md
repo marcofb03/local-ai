@@ -23,9 +23,9 @@ Chat or talk out loud. No account, no subscription, no cloud AI.
 
 <div align="center">
 
-| Chat | Choose a model | Download models |
+| 1. Download models | 2. Choose a model | 3. Chat |
 |:---:|:---:|:---:|
-| <img src="docs/chat.webp" width="240" alt="A chat answering a cheesecake question in airplane mode"> | <img src="docs/models.webp" width="240" alt="The menu for switching between models"> | <img src="docs/downloads.webp" width="240" alt="Settings with the list of models to download"> |
+| <img src="docs/downloads.webp" width="240" alt="Settings with the list of models to download"> | <img src="docs/models.webp" width="240" alt="The menu for switching between models"> | <img src="docs/chat.webp" width="240" alt="A chat answering a cheesecake question in airplane mode"> |
 
 </div>
 
